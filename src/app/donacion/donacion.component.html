@@ -1,0 +1,34 @@
+<div class="container">
+  <h2>Formulario de Donación</h2>
+
+  <form (ngSubmit)="enviarDonacion()">
+
+    <label>Tipo de Donante:</label>
+    <select [(ngModel)]="donacion.tipoDonante" name="tipoDonante" required>
+      <option value="natural">Persona Natural</option>
+      <option value="juridica">Persona Jurídica</option>
+    </select>
+
+    <div *ngIf="donacion.tipoDonante === 'natural'">
+      <label>Nombre:</label>
+      <input type="text" [(ngModel)]="donacion.nombre" name="nombre" required>
+    </div>
+
+    <div *ngIf="donacion.tipoDonante === 'juridica'">
+      <label>Razón Social:</label>
+      <input type="text" [(ngModel)]="donacion.razonSocial" name="razonSocial" required>
+    </div>
+
+    <label>Monto:</label>
+    <input type="number" [(ngModel)]="donacion.monto" name="monto" required>
+
+    <label>Método de Pago:</label>
+    <select [(ngModel)]="donacion.metodoPago" name="metodoPago" required>
+      <option value="yape">Yape</option>
+      <option value="plin">Plin</option>
+    </select>
+
+    <button type="submit">Donar</button>
+
+  </form>
+</div>
