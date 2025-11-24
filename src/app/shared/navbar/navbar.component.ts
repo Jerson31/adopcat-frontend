@@ -29,6 +29,7 @@ import { RouterModule } from '@angular/router';
              class="bg-purple-600 text-white px-4 py-1.5 rounded-full hover:bg-purple-700">
             Registrarme
           </a>
+          <a routerLink="/donacion">Donaciones</a>
           <a routerLink="/admin/cats" class="text-sm text-gray-600">
   Admin
 </a>
